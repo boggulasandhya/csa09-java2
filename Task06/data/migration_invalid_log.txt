@@ -1,0 +1,7 @@
+LINE_NUMBER | RAW_DATA | REJECTION_REASON
+--------------------------------------------------------------------
+2 | P1002,DAMAGED_RECORD_MISSING_FIELDS | Invalid field count: expected 7, found 2
+4 | [EMPTY_LINE] | Record line is blank
+5 | P1004,RA2411003010004,Rahul Verma,105,Guindy,2026-12-31,INVALID_AMOUNT | For input string: "INVALID_AMOUNT"
+6 | P1005,RA2411003010005,Sneha Nair,106,Central,2026-12-31,-500.00 | Amount paid cannot be negative: -500.0
+8 | P1007,RA2411003010007,Incomplet | Invalid field count: expected 7, found 3
