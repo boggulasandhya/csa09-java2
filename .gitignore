@@ -1,0 +1,18 @@
+# Compiled Java classes and build outputs
+build/
+target/
+*.class
+
+# Test data snapshots and temporary files
+*.tmp
+*.log
+Task02/data/*.log
+!Task01/data/*.txt
+!Task01/data/*.bin
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
