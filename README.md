@@ -1,14 +1,14 @@
 # Campus Bus Pass Data Persistence Engineering System
 **Course Outcome CO5: Java I/O, Serialization, and JDBC**  
 **Course Code:** CSA09 – Programming in Java  
-**Repository Name Format:** `CSA09-<RegisterNumber>-Assignment5`  
+**Repository Name Format:** https://github.com/boggulasandhya/csa09-java2 
 
 ---
 
 ## Student Submission Information
-- **Student Name:** [Your Full Name]
-- **Register Number:** [Your Register Number]
-- **Department:** Computer Science and Engineering / Information Technology
+- **Student Name:** B.Sandhya
+- **Register Number:** 192311292
+- **Department:** Computer Science and Engineering 
 - **Institution:** SIMATS Engineering
 - **Java Platform:** Java SE 21.0.1 LTS (Oracle Corporation / OpenJDK)
 - **Database Engine:** MySQL Server 8.0.x / 8.3.x (with In-Memory Fallback Engine)
